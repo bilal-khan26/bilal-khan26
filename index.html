@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portfolio of Muhammad Bilal Sina, a BS IT student learning web development.">
+<title>Muhammad Bilal Sina | Portfolio</title>
+<style>
+:root{--bg:#0b1220;--panel:#111c30;--muted:#aab6ca;--text:#f4f7fc;--accent:#65d6c4;--line:#263650}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+a{color:inherit;text-decoration:none} .wrap{width:min(1080px,92%);margin:auto}
+header{position:sticky;top:0;background:#0b1220eF;border-bottom:1px solid var(--line);z-index:5;backdrop-filter:blur(12px)}
+nav{display:flex;justify-content:space-between;align-items:center;min-height:68px;gap:20px}
+.logo{font-weight:800;letter-spacing:.4px} .logo span{color:var(--accent)}
+.links{display:flex;gap:22px;flex-wrap:wrap;color:var(--muted);font-size:.95rem}
+.links a:hover{color:var(--accent)}
+.hero{padding:88px 0 72px;display:grid;grid-template-columns:1.4fr .8fr;gap:44px;align-items:center}
+.eyebrow{color:var(--accent);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.8rem}
+h1{font-size:clamp(2.4rem,6vw,4.5rem);line-height:1.08;margin:14px 0}
+h1 span{color:var(--accent)} .lead{color:var(--muted);font-size:1.12rem;max-width:650px}
+.actions{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.btn{padding:11px 18px;border-radius:10px;border:1px solid var(--accent);font-weight:700}
+.primary{background:var(--accent);color:#07131d} .secondary{color:var(--accent)}
+.portrait{width:min(270px,100%);aspect-ratio:1;object-fit:cover;border-radius:28px;border:3px solid var(--accent);box-shadow:18px 18px 0 #1b3044}
+section{padding:58px 0;border-top:1px solid var(--line)}
+h2{font-size:2rem;margin:0 0 22px} .muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);padding:22px;border-radius:16px}
+.card h3{margin:0 0 8px;color:var(--accent)} .chips{display:flex;gap:10px;flex-wrap:wrap}
+.chip{padding:8px 13px;border:1px solid #38506a;border-radius:999px;color:#dbe7f7;background:#111c30}
+table{width:100%;border-collapse:collapse;background:var(--panel);border-radius:12px;overflow:hidden}
+th,td{padding:12px;text-align:left;border-bottom:1px solid var(--line)} th{color:var(--accent)}
+footer{padding:30px 0;color:var(--muted);text-align:center;border-top:1px solid var(--line)}
+@media(max-width:720px){.hero{grid-template-columns:1fr;padding:58px 0}.portrait{width:190px;grid-row:1}.grid{grid-template-columns:1fr}.links{gap:12px;font-size:.85rem}}
+</style>
+</head>
+<body>
+<header><nav class="wrap">
+  <a class="logo" href="#home">Bilal<span>.</span></a>
+  <div class="links"><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#languages">Languages</a><a href="#contact">Contact</a></div>
+</nav></header>
+<main>
+<div class="wrap hero" id="home">
+  <div>
+    <div class="eyebrow">BS IT Student · Aspiring Web Developer</div>
+    <h1>Hello, I'm<br><span>Muhammad Bilal Sina</span></h1>
+    <p class="lead">I am an Information Technology student interested in web development and learning how to build useful, accessible websites. I am currently developing my skills in HTML, CSS and JavaScript.</p>
+    <div class="actions"><a class="btn primary" href="#contact">Get in touch</a><a class="btn secondary" href="#skills">Explore my skills</a></div>
+  </div>
+  <img class="portrait" src="data:image/jpeg;base64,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" alt="Portrait of Muhammad Bilal Sina">
+</div>
+
+<section id="about"><div class="wrap">
+  <div class="eyebrow">A little about me</div><h2>About Me</h2>
+  <p class="muted">I am a BS IT student from Pakistan with an interest in technology, computer science and website development. My goal is to keep learning, gain practical experience and create projects that solve real problems.</p>
+</div></section>
+
+<section id="education"><div class="wrap">
+  <div class="eyebrow">My background</div><h2>Education</h2>
+  <div class="card"><h3>Bachelor of Science in Information Technology</h3><p class="muted">BS IT · Add your university name and expected graduation year here.</p></div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <div class="eyebrow">What I'm learning</div><h2>Technical Interests</h2>
+  <div class="chips"><span class="chip">HTML — learning</span><span class="chip">CSS — learning</span><span class="chip">JavaScript — learning</span><span class="chip">Web Development</span><span class="chip">Information Technology</span></div>
+  <p class="muted">Add your completed projects and tools here as you gain experience.</p>
+</div></section>
+
+<section id="languages"><div class="wrap">
+  <div class="eyebrow">Communication</div><h2>Language Skills</h2>
+  <div class="grid">
+    <div class="card"><h3>Pashto</h3><p class="muted">Mother tongue</p></div>
+    <div class="card"><h3>English</h3><p class="muted">Listening A1 · Reading A2 · Spoken production A1 · Spoken interaction A1 · Writing A1</p></div>
+  </div>
+</div></section>
+
+<section id="additional"><div class="wrap">
+  <div class="eyebrow">Additional information</div><h2>Driving Licence</h2>
+  <div class="chips"><span class="chip">AM</span><span class="chip">A2</span><span class="chip">B</span></div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="eyebrow">Let's connect</div><h2>Contact</h2>
+  <div class="card"><p class="muted">Add a professional email address or LinkedIn/GitHub profile here before publishing your portfolio.</p>
+  <p><strong>GitHub:</strong> <a class="secondary" href="https://github.com/">Add your GitHub profile URL</a></p>
+  <p><strong>LinkedIn:</strong> <span class="muted">Add your LinkedIn profile URL</span></p></div>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 Muhammad Bilal Sina · Personal Portfolio</div></footer>
+</body></html>
